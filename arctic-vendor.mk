@@ -7122,7 +7122,6 @@ PRODUCT_PACKAGES += \
     libmiriskmanager_trusty \
     vendor.xiaomi.hardware.misauth-V1-ndk \
     vendor.xiaomi.hardware.mrm-V1-ndk \
-    manifest.xml \
     android.hardware.weaver.xml \
     manifest_vendor.xiaomi.hardware.mlipay.xml \
     mrm.xml \

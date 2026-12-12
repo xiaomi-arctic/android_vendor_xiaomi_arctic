@@ -25637,15 +25637,6 @@ cc_prebuilt_library_shared {
 }
 
 prebuilt_etc_xml {
-    name: "manifest.xml",
-    owner: "xiaomi",
-    src: "proprietary/odm/etc/vintf/manifest.xml",
-    filename_from_src: true,
-    sub_dir: "vintf",
-    device_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "android.hardware.weaver.xml",
     owner: "xiaomi",
     src: "proprietary/odm/etc/vintf/manifest/android.hardware.weaver.xml",
